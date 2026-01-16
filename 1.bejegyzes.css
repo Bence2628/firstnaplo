@@ -1,0 +1,33 @@
+body {
+    background-image: url("love.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+div {
+    position: relative;
+    width: 1000px;
+    height: 500px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 100px;
+    margin-bottom: 100px;
+    background-color: rgba(211, 211, 211, 60%);
+    border-radius: 50px;
+}
+
+h1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 30px;
+}
+
+p {
+    font-size: 20px;
+    position: absolute;
+    left: 120px;
+    right: 120px;
+    top: 120px;
+}
